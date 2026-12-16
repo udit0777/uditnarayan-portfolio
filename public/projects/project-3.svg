@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" fill="none">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#080D18"/>
+      <stop offset="100%" stop-color="#101827"/>
+    </linearGradient>
+    <radialGradient id="glow3" cx="0.7" cy="0.3" r="0.5">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="800" fill="url(#bg3)"/>
+  <rect x="48" y="40" width="1184" height="720" rx="22" fill="#0B1220" stroke="#334155" stroke-opacity="0.45"/>
+  <rect x="48" y="40" width="1184" height="52" rx="22" fill="#0A101C"/>
+  <rect x="48" y="70" width="1184" height="22" fill="#0A101C"/>
+  <circle cx="78" cy="66" r="6" fill="#F87171"/>
+  <circle cx="100" cy="66" r="6" fill="#FBBF24"/>
+  <circle cx="122" cy="66" r="6" fill="#34D399"/>
+  <rect x="160" y="54" width="340" height="24" rx="12" fill="#1E293B"/>
+  <text x="178" y="71" fill="#94A3B8" font-family="Segoe UI, Arial" font-size="12">udit.dev</text>
+  <rect x="88" y="118" width="1104" height="54" rx="12" fill="#101827" fill-opacity="0.9"/>
+  <text x="112" y="151" fill="#F8FAFC" font-family="Segoe UI, Arial" font-size="18" font-weight="700">UDIT.DEV</text>
+  <rect x="780" y="136" width="48" height="10" rx="5" fill="#64748B"/>
+  <rect x="848" y="136" width="48" height="10" rx="5" fill="#64748B"/>
+  <rect x="916" y="136" width="48" height="10" rx="5" fill="#64748B"/>
+  <rect x="1000" y="128" width="110" height="30" rx="10" fill="#3B82F6"/>
+  <rect x="88" y="196" width="640" height="480" rx="18" fill="#121D2E" stroke="#334155" stroke-opacity="0.3"/>
+  <rect x="88" y="196" width="640" height="480" fill="url(#glow3)"/>
+  <rect x="120" y="240" width="190" height="14" rx="7" fill="#38BDF8"/>
+  <rect x="120" y="278" width="420" height="42" rx="10" fill="#F8FAFC"/>
+  <rect x="120" y="338" width="340" height="16" rx="8" fill="#94A3B8" fill-opacity="0.45"/>
+  <rect x="120" y="372" width="280" height="14" rx="7" fill="#94A3B8" fill-opacity="0.25"/>
+  <rect x="120" y="430" width="150" height="42" rx="12" fill="#3B82F6"/>
+  <rect x="288" y="430" width="150" height="42" rx="12" fill="transparent" stroke="#38BDF8"/>
+  <circle cx="980" cy="360" r="170" fill="#3B82F6" fill-opacity="0.08"/>
+  <rect x="780" y="220" width="380" height="420" rx="24" fill="#121D2E" stroke="#3B82F6" stroke-opacity="0.25"/>
+  <rect x="816" y="268" width="120" height="12" rx="6" fill="#38BDF8"/>
+  <rect x="816" y="304" width="280" height="20" rx="8" fill="#E2E8F0"/>
+  <rect x="816" y="346" width="240" height="12" rx="6" fill="#64748B"/>
+  <rect x="816" y="390" width="308" height="90" rx="14" fill="#0F172A"/>
+  <rect x="816" y="504" width="140" height="34" rx="10" fill="#1E293B" stroke="#334155"/>
+  <rect x="972" y="504" width="140" height="34" rx="10" fill="#1E293B" stroke="#334155"/>
+  <rect x="816" y="560" width="90" height="28" rx="14" fill="#1E293B"/>
+  <rect x="920" y="560" width="90" height="28" rx="14" fill="#1E293B"/>
+  <rect x="1024" y="560" width="90" height="28" rx="14" fill="#1E293B"/>
+</svg>
