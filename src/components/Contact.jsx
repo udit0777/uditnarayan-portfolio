@@ -2,6 +2,7 @@ import { useId, useState } from 'react'
 import { motion } from 'framer-motion'
 import { Mail, MapPin, Send } from 'lucide-react'
 import { profile } from '../data'
+import { GitHubIcon } from './icons'
 import { fadeUp, stagger } from '../lib/motion'
 import SectionHeading from './SectionHeading'
 
@@ -111,6 +112,21 @@ export default function Contact() {
                   <p className="mt-1 text-sm font-medium text-text">{profile.location}</p>
                 </div>
               </div>
+
+              <a
+                href={profile.socials.github}
+                target="_blank"
+                rel="noreferrer"
+                className="flex items-start gap-3 rounded-xl border border-border bg-bg-secondary/60 p-4 transition hover:border-accent/40"
+              >
+                <span className="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-accent/12 text-accent-cyan">
+                  <GitHubIcon size={18} />
+                </span>
+                <span>
+                  <span className="block text-[11px] tracking-wide text-muted uppercase">GitHub</span>
+                  <span className="mt-1 block text-sm font-medium text-text">github.com/udit0777</span>
+                </span>
+              </a>
             </div>
           </motion.aside>
 

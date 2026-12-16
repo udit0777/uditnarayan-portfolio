@@ -89,6 +89,19 @@ export default function About() {
                     </a>
                   </dd>
                 </div>
+                <div className="flex items-start justify-between gap-4">
+                  <dt className="text-sm text-muted">GitHub</dt>
+                  <dd className="truncate text-right text-sm font-medium">
+                    <a
+                      href={profile.socials.github}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="text-accent-cyan transition hover:text-accent"
+                    >
+                      github.com/udit0777
+                    </a>
+                  </dd>
+                </div>
               </dl>
 
               <div className="mt-7 rounded-xl border border-dashed border-border bg-bg-secondary/70 p-4 font-mono text-[11px] leading-6 text-muted sm:text-xs">

@@ -78,6 +78,16 @@ export default function Footer() {
                   {profile.email}
                 </a>
               </li>
+              <li>
+                <a
+                  href={profile.socials.github}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="transition hover:text-accent-cyan"
+                >
+                  github.com/udit0777
+                </a>
+              </li>
               <li>{profile.location}</li>
             </ul>
           </div>

@@ -11,7 +11,7 @@ import {
   Sparkles,
   Braces,
 } from 'lucide-react'
-import { skillGroups } from '../data'
+import { profile, skillGroups } from '../data'
 import { stagger } from '../lib/motion'
 import SectionHeading from './SectionHeading'
 import { GitHubIcon } from './icons'
@@ -58,15 +58,34 @@ export default function Skills() {
               <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
                 {group.skills.map((skill) => {
                   const Icon = iconMap[skill.icon] ?? Code2
-                  return (
-                    <div
-                      key={skill.name}
-                      className="group flex items-center gap-3 rounded-xl border border-border bg-bg-secondary/55 px-3.5 py-3 transition duration-300 hover:-translate-y-0.5 hover:border-accent/40 hover:bg-bg-secondary"
-                    >
+                  const className =
+                    'group flex items-center gap-3 rounded-xl border border-border bg-bg-secondary/55 px-3.5 py-3 transition duration-300 hover:-translate-y-0.5 hover:border-accent/40 hover:bg-bg-secondary'
+                  const content = (
+                    <>
                       <span className="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-accent/12 text-accent-cyan transition group-hover:bg-accent/18">
                         <Icon size={16} aria-hidden="true" />
                       </span>
                       <span className="text-sm font-medium text-text">{skill.name}</span>
+                    </>
+                  )
+
+                  if (skill.icon === 'github') {
+                    return (
+                      <a
+                        key={skill.name}
+                        href={profile.socials.github}
+                        target="_blank"
+                        rel="noreferrer"
+                        className={className}
+                      >
+                        {content}
+                      </a>
+                    )
+                  }
+
+                  return (
+                    <div key={skill.name} className={className}>
+                      {content}
                     </div>
                   )
                 })}

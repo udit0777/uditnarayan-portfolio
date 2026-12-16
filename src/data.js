@@ -11,9 +11,8 @@ export const profile = {
   location: 'Bhubaneswar, Odisha, India',
   email: 'Uditbabul@gmail.com',
   resumeFile: '/Udit_Narayan_Sahoo_Resume.docx',
-  // Replace these with your real profiles when ready
   socials: {
-    github: '',
+    github: 'https://github.com/udit0777',
     linkedin: '',
   },
 }
