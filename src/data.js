@@ -111,7 +111,7 @@ export const projects = [
 
 export const experience = {
   title: 'Web Developer',
-  company: 'AVP Pvt. Ltd.',
+  company: 'AutoomStudio Pvt. Ltd.',
   period: '2+ Years',
   responsibilities: [
     'Developed and maintained WordPress websites.',
