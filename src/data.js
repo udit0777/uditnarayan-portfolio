@@ -13,7 +13,7 @@ export const profile = {
   resumeFile: '/Udit_Narayan_Sahoo_Resume.docx',
   socials: {
     github: 'https://github.com/udit0777',
-    linkedin: '',
+    linkedin: 'https://www.linkedin.com/in/udit-narayan-sahoo-482b29279/ ',
   },
 }
 
