@@ -10,7 +10,7 @@ export const profile = {
   experienceYears: '2+',
   location: 'Bhubaneswar, Odisha, India',
   email: 'Uditbabul@gmail.com',
-  resumeFile: '/Udit_Narayan_Sahoo_Resume.docx',
+  resumeFile: '/Udit_Narayan_Sahoo_Frontend_WordPress_Resume_Updated.docx',
   socials: {
     github: 'https://github.com/udit0777',
     linkedin: 'https://www.linkedin.com/in/udit-narayan-sahoo-482b29279/ ',
